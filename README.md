@@ -2,7 +2,7 @@
 
 A clean, tested console banking app in Java: open accounts, deposit, withdraw, transfer between customers, review a timestamped transaction history, and keep everything saved between runs.
 
-[![CI](https://github.com/DevSurafel/simple-bank-application/actions/workflows/ci.yml/badge.svg)](https://github.com/DevSurafel/simple-bank-application/actions/workflows/ci.yml)
+[![CI](https://github.com/DevSurafel/java-console-bank/actions/workflows/ci.yml/badge.svg)](https://github.com/DevSurafel/java-console-bank/actions/workflows/ci.yml)
 ![Java](https://img.shields.io/badge/Java-17%2B-ED8B00?logo=openjdk&logoColor=white)
 ![Maven](https://img.shields.io/badge/Maven-3.9-C71A36?logo=apachemaven&logoColor=white)
 ![JUnit 5](https://img.shields.io/badge/tests-JUnit%205-25A162?logo=junit5&logoColor=white)
@@ -73,8 +73,8 @@ No runtime dependencies.
 Requirements: JDK 17 or newer and Maven.
 
 ```bash
-git clone https://github.com/DevSurafel/simple-bank-application.git
-cd simple-bank-application
+git clone https://github.com/DevSurafel/java-console-bank.git
+cd java-console-bank
 mvn package            # compiles, runs all tests, builds target/bank.jar
 java -jar target/bank.jar
 ```
@@ -131,7 +131,7 @@ Transaction history for Surafel (surafel):
 ## Project structure
 
 ```text
-simple-bank-application/
+java-console-bank/
 ├── pom.xml
 ├── .github/workflows/ci.yml
 └── src
