@@ -1,0 +1,10 @@
+target/
+*.class
+bank-data.tsv
+*.tsv.tmp
+.bank*.tmp
+.idea/
+*.iml
+.vscode/
+.DS_Store
+.env
