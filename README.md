@@ -1,4 +1,4 @@
-# Simple Bank Application
+# Java Console Bank
 
 A clean, tested console banking app in Java: open accounts, deposit, withdraw, transfer between customers, review a timestamped transaction history, and keep everything saved between runs.
 
